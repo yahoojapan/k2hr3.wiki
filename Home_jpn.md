@@ -5,7 +5,7 @@
 
 **K2HR3** は、Yahoo! JAPANが公開している [K2HASH](https://k2hash.antpick.ax/indexja.html)、[K2HASH TRANSACTION PLUGIN](https://k2htpdtor.antpick.ax/indexja.html)、[CHMPX](https://chmpx.antpick.ax/indexja.html)、[K2HDKC](https://k2hdkc.antpick.ax/indexja.html) 等を使って構築されています。  
 
-**K2HR3** については、[K2HR3 ドキュメント](https://k2hr3.antpick.ax/)を参照してください。  
+**K2HR3** については、[K2HR3 ドキュメント](https://k2hr3.antpick.ax/indexja.html)を参照してください。  
 
 # AntPickaxについて
 **K2HR3** は、Yahoo! JAPANがオープンソースとして公開する **AntPickax** プロダクトのひとつです。  
